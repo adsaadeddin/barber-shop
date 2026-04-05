@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "services": "Services",
+    "about": "About",
+    "portfolio": "Portfolio",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "book": "Book Now"
+  },
+  "hero": {
+    "subtitle": "Premium Barbershop",
+    "title": "Where Style Meets Precision",
+    "description": "Experience the art of grooming at its finest. Classic cuts, modern styles, and an atmosphere that redefines luxury.",
+    "cta": "Book Your Appointment",
+    "secondary": "Explore Services"
+  },
+  "services": {
+    "badge": "Our Services",
+    "title": "Crafted for the Modern Gentleman",
+    "subtitle": "Every service is tailored to perfection, blending timeless techniques with contemporary style."
+  },
+  "about": {
+    "badge": "About Us",
+    "title": "Masters of the Craft",
+    "subtitle": "With over 15 years of experience, we've perfected the art of barbering — one cut at a time.",
+    "experience": "Years Experience",
+    "clients": "Happy Clients",
+    "awards": "Awards Won",
+    "rating": "Average Rating",
+    "description1": "Founded in 2010, The Royal Cut was born from a passion for precision and an obsession with detail. Our master barbers have trained across the globe, bringing world-class techniques to every chair.",
+    "description2": "We believe a great haircut is more than just a service — it's an experience. From the moment you walk in, you're treated to premium products, expert advice, and an atmosphere designed to make you feel like royalty.",
+    "skills": {
+      "title": "Our Expertise",
+      "classic": "Classic Barbering",
+      "modern": "Modern Styling",
+      "beard": "Beard Sculpting",
+      "color": "Hair Coloring",
+      "skincare": "Skincare & Facials",
+      "consulting": "Style Consulting"
+    }
+  },
+  "portfolio": {
+    "badge": "Our Work",
+    "title": "Transformations That Speak",
+    "subtitle": "Browse through our latest styles and transformations."
+  },
+  "testimonials": {
+    "badge": "Testimonials",
+    "title": "What Our Clients Say",
+    "subtitle": "Don't just take our word for it — hear from the gentlemen who trust us with their look."
+  },
+  "contact": {
+    "badge": "Find Us",
+    "title": "Visit The Royal Cut",
+    "address": "123 Barber Street, Downtown District",
+    "phone": "+1 (555) 123-4567",
+    "email": "info@theroyalcut.com",
+    "hours": {
+      "title": "Opening Hours",
+      "weekdays": "Mon — Fri: 9:00 AM — 8:00 PM",
+      "saturday": "Saturday: 10:00 AM — 6:00 PM",
+      "sunday": "Sunday: Closed"
+    },
+    "copyright": "© 2026 The Royal Cut. All rights reserved."
+  }
+}
