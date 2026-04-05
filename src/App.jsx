@@ -5,6 +5,7 @@ import About from "./components/About";
 import Portfolio from "./components/Portfolio";
 import Testimonials from "./components/Testimonials";
 import Contact from "./components/Contact";
+import WhatsAppButton from "./components/WhatsAppButton";
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
       <Portfolio />
       <Testimonials />
       <Contact />
+      <WhatsAppButton />
     </>
   );
 }

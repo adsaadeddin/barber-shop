@@ -8,7 +8,6 @@ import {
   Sparkles,
   MessageCircle,
 } from "lucide-react";
-import { stats } from "../constants/content";
 
 const skillIcons = [Scissors, TrendingUp, Brush, Palette, Sparkles, MessageCircle];
 const skillKeys = ["classic", "modern", "beard", "color", "skincare", "consulting"];
@@ -36,29 +35,6 @@ export default function About() {
           <p className="text-neutral-400 max-w-xl mx-auto">
             {t("about.subtitle")}
           </p>
-        </motion.div>
-
-        {/* Stats */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16"
-        >
-          {stats.map((s, i) => (
-            <div
-              key={i}
-              className="text-center p-6 bg-neutral-900/50 border border-neutral-800 rounded-xl"
-            >
-              <div className="font-heading text-4xl font-bold text-gold-400 mb-1">
-                {s.value}
-              </div>
-              <div className="text-neutral-400 text-sm uppercase tracking-wider">
-                {t(`about.${s.keyEn}`)}
-              </div>
-            </div>
-          ))}
         </motion.div>
 
         {/* Content */}

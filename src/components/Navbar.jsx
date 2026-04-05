@@ -1,8 +1,7 @@
 import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
-import { Menu, X, Scissors } from "lucide-react";
-import { PopupButton } from "react-calendly";
-import { CALENDLY_URL } from "../constants/content";
+import { Menu, X } from "lucide-react";
+import { BOOKING_URL, LOGO_URL } from "../constants/content";
 
 const navLinks = ["services", "about", "portfolio", "testimonials", "contact"];
 
@@ -33,13 +32,14 @@ export default function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+      <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-3">
         {/* Logo */}
         <a href="#" className="flex items-center gap-2 group">
-          <Scissors className="w-7 h-7 text-gold-400 group-hover:rotate-45 transition-transform duration-300" />
-          <span className="font-heading text-xl font-bold tracking-wide text-white">
-            THE ROYAL <span className="text-gold-400">CUT</span>
-          </span>
+          <img
+            src={LOGO_URL}
+            alt="Nour Cuts"
+            className="h-12 w-auto object-contain"
+          />
         </a>
 
         {/* Desktop Links */}
@@ -63,12 +63,14 @@ export default function Navbar() {
           >
             {isAr ? "EN" : "عربي"}
           </button>
-          <PopupButton
-            url={CALENDLY_URL}
-            rootElement={document.getElementById("root")}
-            text={t("nav.book")}
-            className="px-5 py-2.5 bg-gold-500 hover:bg-gold-600 text-neutral-950 font-semibold text-sm rounded-md transition-colors cursor-pointer"
-          />
+          <a
+            href={BOOKING_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-5 py-2.5 bg-gold-500 hover:bg-gold-600 text-neutral-950 font-semibold text-sm rounded-md transition-colors"
+          >
+            {t("nav.book")}
+          </a>
         </div>
 
         {/* Mobile toggle */}
@@ -100,12 +102,14 @@ export default function Navbar() {
             >
               {isAr ? "EN" : "عربي"}
             </button>
-            <PopupButton
-              url={CALENDLY_URL}
-              rootElement={document.getElementById("root")}
-              text={t("nav.book")}
-              className="flex-1 px-5 py-2.5 bg-gold-500 hover:bg-gold-600 text-neutral-950 font-semibold text-sm rounded-md transition-colors text-center cursor-pointer"
-            />
+            <a
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-1 px-5 py-2.5 bg-gold-500 hover:bg-gold-600 text-neutral-950 font-semibold text-sm rounded-md transition-colors text-center"
+            >
+              {t("nav.book")}
+            </a>
           </div>
         </div>
       )}

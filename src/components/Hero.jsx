@@ -1,8 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
-import { PopupButton } from "react-calendly";
 import { ChevronDown } from "lucide-react";
-import { CALENDLY_URL } from "../constants/content";
+import { BOOKING_URL } from "../constants/content";
 
 export default function Hero() {
   const { t } = useTranslation();
@@ -51,12 +50,14 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
-          <PopupButton
-            url={CALENDLY_URL}
-            rootElement={document.getElementById("root")}
-            text={t("hero.cta")}
-            className="px-8 py-4 bg-gold-500 hover:bg-gold-400 text-neutral-950 font-bold text-sm uppercase tracking-widest rounded-md transition-all hover:shadow-lg hover:shadow-gold-500/25 cursor-pointer"
-          />
+          <a
+            href={BOOKING_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-8 py-4 bg-gold-500 hover:bg-gold-400 text-neutral-950 font-bold text-sm uppercase tracking-widest rounded-md transition-all hover:shadow-lg hover:shadow-gold-500/25"
+          >
+            {t("hero.cta")}
+          </a>
           <a
             href="#services"
             className="px-8 py-4 border border-neutral-600 hover:border-gold-500 text-neutral-300 hover:text-gold-400 font-medium text-sm uppercase tracking-widest rounded-md transition-all"

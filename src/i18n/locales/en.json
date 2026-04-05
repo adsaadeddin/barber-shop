@@ -21,14 +21,12 @@
   },
   "about": {
     "badge": "About Us",
-    "title": "Masters of the Craft",
-    "subtitle": "With over 15 years of experience, we've perfected the art of barbering — one cut at a time.",
+    "title": "Precision. Style. Experience.",
+    "subtitle": "Your look is our craft — every detail matters.",
     "experience": "Years Experience",
     "clients": "Happy Clients",
-    "awards": "Awards Won",
-    "rating": "Average Rating",
-    "description1": "Founded in 2010, The Royal Cut was born from a passion for precision and an obsession with detail. Our master barbers have trained across the globe, bringing world-class techniques to every chair.",
-    "description2": "We believe a great haircut is more than just a service — it's an experience. From the moment you walk in, you're treated to premium products, expert advice, and an atmosphere designed to make you feel like royalty.",
+    "description1": "At Nour Cuts, we focus on precision, style, and delivering a premium grooming experience. Our skilled barbers combine classic techniques with modern trends to give you the perfect look every time.",
+    "description2": "Whether it's a sharp fade, a clean beard trim, or a relaxing hot towel shave — we treat every client like family. Walk in and experience the Nour Cuts difference.",
     "skills": {
       "title": "Our Expertise",
       "classic": "Classic Barbering",
@@ -51,16 +49,16 @@
   },
   "contact": {
     "badge": "Find Us",
-    "title": "Visit The Royal Cut",
-    "address": "123 Barber Street, Downtown District",
-    "phone": "+1 (555) 123-4567",
-    "email": "info@theroyalcut.com",
+    "title": "Visit Nour Cuts",
+    "address": "1286 Jalna Blvd #7, London, ON N6E 2R6",
+    "phone": "+1 (519) 494-7872",
+    "email": "info@nourcuts.com",
     "hours": {
       "title": "Opening Hours",
       "weekdays": "Mon — Fri: 9:00 AM — 8:00 PM",
       "saturday": "Saturday: 10:00 AM — 6:00 PM",
       "sunday": "Sunday: Closed"
     },
-    "copyright": "© 2026 The Royal Cut. All rights reserved."
+    "copyright": "© 2026 Nour Cuts. All rights reserved."
   }
 }

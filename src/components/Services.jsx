@@ -1,6 +1,5 @@
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
-import { Clock } from "lucide-react";
 import { services } from "../constants/content";
 
 const cardVariants = {
@@ -65,14 +64,10 @@ export default function Services() {
                   {isAr ? s.descAr : s.descEn}
                 </p>
 
-                {/* Footer */}
-                <div className="flex items-center justify-between pt-4 border-t border-neutral-800">
+                {/* Price */}
+                <div className="pt-4 border-t border-neutral-800">
                   <span className="text-gold-400 font-heading text-2xl font-bold">
                     {isAr ? s.priceAr : s.price}
-                  </span>
-                  <span className="flex items-center gap-1.5 text-neutral-500 text-sm">
-                    <Clock className="w-4 h-4" />
-                    {isAr ? s.durationAr : s.duration}
                   </span>
                 </div>
               </motion.div>
