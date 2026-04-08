@@ -107,8 +107,6 @@ export const services = [
   },
 ];
 
-// Place your images in public/gallery/ as 1.jpg, 2.jpg, ... 6.jpg
-// Download them from: https://drive.google.com/drive/folders/1KCG4UJ77vHA96vL1laTrdgJdmJc-8Y5u
 const BASE = import.meta.env.BASE_URL + "gallery/";
 
 export const portfolioItems = [
@@ -116,37 +114,43 @@ export const portfolioItems = [
     titleEn: "Clean Fade",
     titleAr: "فيد نظيف",
     category: "Fade",
-    image: BASE + "1.jpg",
+    image: BASE + "fade.PNG",
   },
   {
-    titleEn: "Classic Pompadour",
-    titleAr: "بومبادور كلاسيكي",
-    category: "Classic",
-    image: BASE + "2.jpg",
-  },
-  {
-    titleEn: "Beard Design",
-    titleAr: "تصميم لحية",
+    titleEn: "Beard Sculpting",
+    titleAr: "نحت اللحية",
     category: "Beard",
-    image: BASE + "3.jpg",
+    image: BASE + "beard.PNG",
   },
   {
     titleEn: "Textured Crop",
-    titleAr: "كروب محاكي",
+    titleAr: "كروب عصري",
     category: "Modern",
-    image: BASE + "4.jpg",
+    image: BASE + "03AF06C9-B6CC-4871-AE28-E144EE7C4F23.PNG",
+  },
+  {
+    titleEn: "Skin Fade",
+    titleAr: "سكن فيد",
+    category: "Fade",
+    image: BASE + "32581060-9C8D-41B9-8C81-7E7BE32EAEBF.JPG",
   },
   {
     titleEn: "Slick Back",
     titleAr: "سليك باك",
     category: "Classic",
-    image: BASE + "5.jpg",
+    image: BASE + "33EACEF7-8BF2-4D26-94B7-0F330E0AB95C.PNG",
   },
   {
-    titleEn: "Buzz Cut Art",
-    titleAr: "فن الباز كت",
+    titleEn: "Facial Treatment",
+    titleAr: "علاج البشرة",
+    category: "Grooming",
+    image: BASE + "6417DE48-7B12-4B7A-BDC1-9C33C3E8F649.PNG",
+  },
+  {
+    titleEn: "Line Design",
+    titleAr: "تصميم خطوط",
     category: "Creative",
-    image: BASE + "6.jpg",
+    image: BASE + "F9443C5D-C732-46B9-B643-2F0F125C16DA.PNG",
   },
 ];
 

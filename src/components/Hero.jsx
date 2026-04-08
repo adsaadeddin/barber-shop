@@ -9,7 +9,7 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background overlay */}
-      <div className="absolute inset-0 bg-[url('/gallery/hero.jpg')] bg-cover bg-center" />
+      <div className="absolute inset-0 bg-[url('/gallery/saloon.PNG')] bg-cover bg-center" />
       <div className="absolute inset-0 bg-gradient-to-b from-neutral-950/80 via-neutral-950/60 to-neutral-950" />
 
       {/* Gold accent lines */}
