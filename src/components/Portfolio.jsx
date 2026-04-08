@@ -2,15 +2,6 @@ import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
 import { portfolioItems } from "../constants/content";
 
-const placeholderImages = [
-  "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&q=80",
-  "https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600&q=80",
-  "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&q=80",
-  "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=600&q=80",
-  "https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=80",
-  "https://images.unsplash.com/photo-1596728325488-58c87691e9af?w=600&q=80",
-];
-
 export default function Portfolio() {
   const { t, i18n } = useTranslation();
   const isAr = i18n.language === "ar";
@@ -47,7 +38,7 @@ export default function Portfolio() {
               className="group relative aspect-[4/5] rounded-xl overflow-hidden cursor-pointer"
             >
               <img
-                src={placeholderImages[i]}
+                src={item.image}
                 alt={isAr ? item.titleAr : item.titleEn}
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
               />

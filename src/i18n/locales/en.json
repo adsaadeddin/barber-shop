@@ -25,8 +25,8 @@
     "subtitle": "Your look is our craft — every detail matters.",
     "experience": "Years Experience",
     "clients": "Happy Clients",
-    "description1": "At Nour Cuts, we focus on precision, style, and delivering a premium grooming experience. Our skilled barbers combine classic techniques with modern trends to give you the perfect look every time.",
-    "description2": "Whether it's a sharp fade, a clean beard trim, or a relaxing hot towel shave — we treat every client like family. Walk in and experience the Nour Cuts difference.",
+    "description1": "At Nour Cuts, we specialize in precision, style, and a premium grooming experience. Every haircut is executed with meticulous attention to detail to ensure a sharp, modern look. Our mission is simple: ensuring every client leaves feeling confident and satisfied.",
+    "description2": "From expert fades to full grooming treatments, we take the time to get it right in a clean, professional, and welcoming environment.",
     "skills": {
       "title": "Our Expertise",
       "classic": "Classic Barbering",
@@ -55,9 +55,9 @@
     "email": "info@nourcuts.com",
     "hours": {
       "title": "Opening Hours",
-      "weekdays": "Mon — Fri: 9:00 AM — 8:00 PM",
-      "saturday": "Saturday: 10:00 AM — 6:00 PM",
-      "sunday": "Sunday: Closed"
+      "monday": "Monday: 10:00 AM — 4:00 PM",
+      "tueSat": "Tuesday — Saturday: 10:00 AM — 8:00 PM",
+      "sunday": "Sunday: 11:00 AM — 7:00 PM"
     },
     "copyright": "© 2026 Nour Cuts. All rights reserved."
   }

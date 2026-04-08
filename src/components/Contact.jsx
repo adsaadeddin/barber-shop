@@ -60,10 +60,10 @@ export default function Contact() {
                   {t("contact.hours.title")}
                 </h4>
                 <p className="text-neutral-400 text-sm">
-                  {t("contact.hours.weekdays")}
+                  {t("contact.hours.monday")}
                 </p>
                 <p className="text-neutral-400 text-sm">
-                  {t("contact.hours.saturday")}
+                  {t("contact.hours.tueSat")}
                 </p>
                 <p className="text-neutral-400 text-sm">
                   {t("contact.hours.sunday")}
