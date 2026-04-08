@@ -39,8 +39,8 @@ export const services = [
     nameAr: "تحديد لحية",
     descEn: "Shaping & line-ups",
     descAr: "تحديد وتشكيل اللحية بدقة",
-    price: "$29.99",
-    priceAr: "٢٩.٩٩$",
+    price: "$24.99",
+    priceAr: "٢٤.٩٩$",
   },
   {
     icon: Flame,
@@ -66,8 +66,8 @@ export const services = [
     nameAr: "حلاقة بالموس وفوطة ساخنة",
     descEn: "Straight razor finish",
     descAr: "حلاقة بالموس الكلاسيكي",
-    price: "$29.99",
-    priceAr: "٢٩.٩٩$",
+    price: "$24.99",
+    priceAr: "٢٤.٩٩$",
   },
   {
     icon: Droplets,
