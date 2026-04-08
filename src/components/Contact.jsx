@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Clock } from "lucide-react";
 import { LOGO_URL, SOCIAL } from "../constants/content";
 
 export default function Contact() {
@@ -45,12 +45,6 @@ export default function Contact() {
               <Phone className="w-5 h-5 text-gold-400 mt-0.5 shrink-0" />
               <div>
                 <h4 className="text-white font-medium">{t("contact.phone")}</h4>
-              </div>
-            </div>
-            <div className="flex items-start gap-4 p-5 bg-neutral-900/50 border border-neutral-800 rounded-xl">
-              <Mail className="w-5 h-5 text-gold-400 mt-0.5 shrink-0" />
-              <div>
-                <h4 className="text-white font-medium">{t("contact.email")}</h4>
               </div>
             </div>
             <div className="flex items-start gap-4 p-5 bg-neutral-900/50 border border-neutral-800 rounded-xl">
@@ -122,7 +116,6 @@ export default function Contact() {
             </a>
           </div>
 
-          <p className="text-neutral-500 text-sm">{t("contact.copyright")}</p>
         </div>
       </div>
     </section>

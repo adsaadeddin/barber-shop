@@ -52,13 +52,11 @@
     "title": "Visit Nour Cuts",
     "address": "1286 Jalna Blvd #7, London, ON N6E 2R6",
     "phone": "+1 (519) 494-7872",
-    "email": "info@nourcuts.com",
     "hours": {
       "title": "Opening Hours",
       "monday": "Monday: 10:00 AM — 4:00 PM",
       "tueSat": "Tuesday — Saturday: 10:00 AM — 8:00 PM",
       "sunday": "Sunday: 11:00 AM — 7:00 PM"
-    },
-    "copyright": "© 2026 Nour Cuts. All rights reserved."
+    }
   }
 }
