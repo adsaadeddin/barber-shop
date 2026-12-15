@@ -5,7 +5,8 @@
     "portfolio": "Portfolio",
     "testimonials": "Testimonials",
     "contact": "Contact",
-    "book": "Book Now"
+    "book": "Book Now",
+    "booking": "Booking"
   },
   "hero": {
     "subtitle": "Premium Barbershop",
@@ -17,7 +18,8 @@
   "services": {
     "badge": "Our Services",
     "title": "Crafted for the Modern Gentleman",
-    "subtitle": "Every service is tailored to perfection, blending timeless techniques with contemporary style."
+    "subtitle": "Every service is tailored to perfection, blending timeless techniques with contemporary style.",
+    "bookThis": "Book this"
   },
   "about": {
     "badge": "About Us",
@@ -58,5 +60,11 @@
       "tueSat": "Tuesday — Saturday: 10:00 AM — 8:00 PM",
       "sunday": "Sunday: 11:00 AM — 7:00 PM"
     }
+  },
+  "booking": {
+    "badge": "Online Booking",
+    "title": "Book Your Appointment",
+    "subtitle": "Pick your service, barber and time — right here.",
+    "openNew": "Trouble booking? Open the booking page"
   }
 }

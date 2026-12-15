@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
-import { services } from "../constants/content";
+import { services, BOOKING_URL } from "../constants/content";
 
 const cardVariants = {
   hidden: { opacity: 0, y: 40 },
@@ -65,10 +65,18 @@ export default function Services() {
                 </p>
 
                 {/* Price */}
-                <div className="pt-4 border-t border-neutral-800">
+                <div className="pt-4 border-t border-neutral-800 flex items-center justify-between gap-3">
                   <span className="text-gold-400 font-heading text-2xl font-bold">
                     {isAr ? s.priceAr : s.price}
                   </span>
+                  <a
+                    href={BOOKING_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2 border border-gold-500/60 text-gold-400 hover:bg-gold-500 hover:text-neutral-950 text-xs font-semibold uppercase tracking-widest rounded-md transition-colors"
+                  >
+                    {t("services.bookThis")}
+                  </a>
                 </div>
               </motion.div>
             );

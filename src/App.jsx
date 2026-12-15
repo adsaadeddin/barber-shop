@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Services from "./components/Services";
+import Booking from "./components/Booking";
 import About from "./components/About";
 import Portfolio from "./components/Portfolio";
 import Testimonials from "./components/Testimonials";
@@ -13,6 +14,7 @@ export default function App() {
       <Navbar />
       <Hero />
       <Services />
+      <Booking />
       <About />
       <Portfolio />
       <Testimonials />

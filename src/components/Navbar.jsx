@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Menu, X } from "lucide-react";
 import { BOOKING_URL, LOGO_URL } from "../constants/content";
 
-const navLinks = ["services", "about", "portfolio", "testimonials", "contact"];
+const navLinks = ["services", "booking", "about", "portfolio", "testimonials", "contact"];
 
 export default function Navbar() {
   const { t, i18n } = useTranslation();
